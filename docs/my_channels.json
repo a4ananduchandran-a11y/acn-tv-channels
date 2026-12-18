@@ -379,14 +379,6 @@
       "headers": {}
     },
     {
-      "name": "meWATCH LIVE 1 (1080p)",
-      "tvg_id": "meWATCHLIVE1.sg@SD",
-      "logo": "https://i.imgur.com/ppxUDxB.png",
-      "group": "Entertainment",
-      "url": "https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd",
-      "headers": {}
-    },
-    {
       "name": "MTA7 Asia (1080p)",
       "tvg_id": "MTA7Asia.uk@SD",
       "logo": "https://i.imgur.com/3Nl8Tpu.png",
