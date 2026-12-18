@@ -139,4 +139,64 @@ def write_summary(malayalam: list[dict], sports: list[dict]) -> None:
         "",
         "<details><summary>All Sports channels</summary>",
         "",
-        *[f"- {c['name']} (`{c['tvg_
+        *[f"- {c['name']} (`{c['tvg_id']}`)" for c in sports],
+        "",
+        "</details>",
+    ]
+    Path(summary_path).write_text("\n".join(lines), encoding="utf-8")
+
+
+def main() -> None:
+    cfg = json.loads(CUSTOM_FILE.read_text(encoding="utf-8"))
+    excluded = [k.lower().strip() for k in cfg.get("excluded_keywords", []) if k.strip()]
+    skip_geo = bool(cfg.get("skip_geo_blocked", True))
+    include_all_sports = bool(cfg.get("include_all_global_sports", False))
+    india_sports_kw = [
+        k.lower().strip()
+        for k in cfg.get("india_sports_keywords", cfg.get("sports_keywords", []))
+        if k.strip()
+    ]
+    global_sports_kw = [
+        k.lower().strip()
+        for k in cfg.get("global_sports_keywords", cfg.get("sports_keywords", []))
+        if k.strip()
+    ]
+
+    fetched_mal = []
+    for url in MALAYALAM_SOURCES:
+        fetched_mal.extend(parse_m3u(fetch_text(url), "Malayalam"))
+
+    india_entries = parse_m3u(fetch_text(INDIA_SOURCE), "India")
+    india_sports = [
+        c
+        for c in india_entries
+        if "sports" in c["group"].lower()
+        or any(kw in c["name"].lower() or kw in c["tvg_id"].lower() for kw in india_sports_kw)
+    ]
+
+    global_sports = parse_m3u(fetch_text(SPORTS_SOURCE), "Sports")
+    if not include_all_sports:
+        global_sports = [
+            c
+            for c in global_sports
+            if ".in" in c["tvg_id"].lower()
+            or any(kw in c["name"].lower() or kw in c["tvg_id"].lower() for kw in global_sports_kw)
+        ]
+
+    malayalam_out = merge_channels(cfg.get("malayalam", []), fetched_mal, excluded, skip_geo)
+    sports_out = merge_channels(
+        cfg.get("sports", []), india_sports + global_sports, excluded, skip_geo
+    )
+
+    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    payload = {"malayalam": malayalam_out, "sports": sports_out}
+    OUT_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    print(
+        f"Wrote {len(malayalam_out)} Malayalam and {len(sports_out)} Sports channels to {OUT_FILE}"
+    )
+    write_summary(malayalam_out, sports_out)
+
+
+if __name__ == "__main__":
+    main()
