@@ -5,15 +5,19 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).parent
+CHANNELS_FILE = ROOT / "docs" / "my_channels.json"
 CUSTOM_FILE = ROOT / "custom_channels.json"
-OUT_FILE = ROOT / "docs" / "my_channels.json"
 
-MALAYALAM_SOURCES = [
-    "https://iptv-org.github.io/iptv/languages/mal.m3u",
-    "https://iptv-org.github.io/iptv/subdivisions/in-kl.m3u",
-]
-INDIA_SOURCE = "https://iptv-org.github.io/iptv/countries/in.m3u"
-SPORTS_SOURCE = "https://iptv-org.github.io/iptv/categories/sports.m3u"
+SOURCES = {
+    "malayalam": [
+        "https://iptv-org.github.io/iptv/languages/mal.m3u",
+        "https://iptv-org.github.io/iptv/subdivisions/in-kl.m3u",
+    ],
+    "sports": [
+        "https://iptv-org.github.io/iptv/countries/in.m3u",
+        "https://iptv-org.github.io/iptv/categories/sports.m3u",
+    ],
+}
 
 EXTINF_RE = re.compile(r'#EXTINF:[^"]*(?:"[^"]*"[^"]*)*,(.*)')
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
@@ -21,10 +25,11 @@ META_TAG_RE = re.compile(
     r"\s*[\(\[]\s*(?:\d{3,4}p(?:\s+[^)\]]*)?|geo-blocked|not\s+24/7)\s*[\)\]]",
     re.IGNORECASE,
 )
+RES_RE = re.compile(r"\((\d{3,4})p", re.IGNORECASE)
 
 
 def fetch_text(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "ACN-TV-Updater/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "ACN-TV-Updater/2.0"})
     try:
         with urllib.request.urlopen(req, timeout=25) as resp:
             return resp.read().decode("utf-8", errors="replace")
@@ -38,13 +43,16 @@ def normalize_name(name: str) -> str:
     return re.sub(r"\s+", " ", cleaned).strip().lower()
 
 
-def is_excluded(name: str, excluded_keywords: list[str]) -> bool:
-    raw = name.lower()
-    norm = normalize_name(name)
-    return any(kw in raw or kw in norm for kw in excluded_keywords)
+def base_tvg_id(tvg_id: str) -> str:
+    return tvg_id.strip().lower().split("@", 1)[0]
 
 
-def parse_m3u(text: str, default_group: str) -> list[dict]:
+def resolution_score(name: str) -> int:
+    m = RES_RE.search(name)
+    return int(m.group(1)) if m else 0
+
+
+def parse_m3u(text: str) -> list[dict]:
     entries = []
     meta = None
     headers = {}
@@ -62,7 +70,7 @@ def parse_m3u(text: str, default_group: str) -> list[dict]:
                 "name": name or "Unknown Channel",
                 "tvg_id": attrs.get("tvg-id", ""),
                 "logo": attrs.get("tvg-logo", ""),
-                "group": attrs.get("group-title", "") or default_group,
+                "group": attrs.get("group-title", ""),
             }
             headers = {}
         elif line.startswith("#EXTVLCOPT:http-user-agent=") and meta is not None:
@@ -79,67 +87,109 @@ def parse_m3u(text: str, default_group: str) -> list[dict]:
     return entries
 
 
-def merge_channels(
-    primary: list[dict],
+def build_lookup(entries: list[dict], skip_geo: bool) -> tuple[dict, dict, dict]:
+    by_exact_id = {}
+    by_base_id = {}
+    by_name = {}
+
+    def put_best(table: dict, key: str, item: dict) -> None:
+        if not key:
+            return
+        existing = table.get(key)
+        if existing is None or resolution_score(item["name"]) > resolution_score(existing["name"]):
+            table[key] = item
+
+    for ch in entries:
+        if skip_geo and "geo-blocked" in ch["name"].lower():
+            continue
+        exact = ch.get("tvg_id", "").strip().lower()
+        base = base_tvg_id(exact)
+        norm = normalize_name(ch["name"])
+
+        put_best(by_exact_id, exact, ch)
+        put_best(by_base_id, base, ch)
+        put_best(by_name, norm, ch)
+
+    return by_exact_id, by_base_id, by_name
+
+
+def refresh_section(
+    channels: list[dict],
     fetched: list[dict],
-    excluded_keywords: list[str],
-    skip_geo_blocked: bool,
-) -> list[dict]:
-    merged = []
-    seen_names = set()
-    seen_urls = set()
+    skip_geo: bool,
+) -> tuple[list[dict], list[str], list[str]]:
+    by_exact_id, by_base_id, by_name = build_lookup(fetched, skip_geo)
+    updated_notes = []
+    unchanged_notes = []
+    out = []
 
-    for ch in primary + fetched:
-        name = ch.get("name", "").strip()
-        url = ch.get("url", "").strip()
-        if not name or not url:
-            continue
-        if ".mpd" in url.lower():
-            continue
-        if is_excluded(name, excluded_keywords):
-            continue
-        if skip_geo_blocked and "geo-blocked" in name.lower():
+    for ch in channels:
+        entry = dict(ch)
+        if entry.get("auto_update") is False:
+            out.append(entry)
+            unchanged_notes.append(f"{entry.get('name', 'Unknown')} (locked)")
             continue
 
-        norm = normalize_name(name)
-        url_key = url.lower()
-        if norm in seen_names or url_key in seen_urls:
-            continue
+        exact = entry.get("tvg_id", "").strip().lower()
+        base = base_tvg_id(exact)
+        norm = normalize_name(entry.get("name", ""))
 
-        seen_names.add(norm)
-        seen_urls.add(url_key)
-        merged.append(
-            {
-                "name": re.sub(r"\s*\[[^\]]+\]", "", name).strip(),
-                "tvg_id": ch.get("tvg_id", ""),
-                "logo": ch.get("logo", ""),
-                "group": ch.get("group", ""),
-                "url": url,
-                "headers": ch.get("headers", {}),
-            }
+        match = (
+            (by_exact_id.get(exact) if exact else None)
+            or (by_base_id.get(base) if base else None)
+            or (by_name.get(norm) if norm else None)
         )
 
-    return merged
+        if match:
+            changed = False
+            if match["url"] and match["url"] != entry.get("url"):
+                entry["url"] = match["url"]
+                entry["headers"] = match.get("headers", {})
+                changed = True
+            elif match.get("headers") and match["headers"] != entry.get("headers", {}):
+                entry["headers"] = match["headers"]
+                changed = True
+
+            if not entry.get("logo") and match.get("logo"):
+                entry["logo"] = match["logo"]
+                changed = True
+
+            if changed:
+                updated_notes.append(f"{entry.get('name', 'Unknown')} -> {entry['url']}")
+            else:
+                unchanged_notes.append(f"{entry.get('name', 'Unknown')} (up to date)")
+        else:
+            unchanged_notes.append(f"{entry.get('name', 'Unknown')} (no iptv-org match, kept as-is)")
+
+        out.append(entry)
+
+    return out, updated_notes, unchanged_notes
 
 
-def write_summary(malayalam: list[dict], sports: list[dict]) -> None:
+def write_summary(
+    mal_updated: list[str],
+    sp_updated: list[str],
+    mal_same: list[str],
+    sp_same: list[str],
+) -> None:
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not summary_path:
         return
     lines = [
-        "### ACN TV Network Playlist Build",
-        f"- **Malayalam channels:** {len(malayalam)}",
-        f"- **Sports channels:** {len(sports)}",
+        "### ACN TV Network Link Sync Summary",
+        f"- **Malayalam links updated:** {len(mal_updated)} (unchanged/kept: {len(mal_same)})",
+        f"- **Sports links updated:** {len(sp_updated)} (unchanged/kept: {len(sp_same)})",
         "",
-        "<details><summary>All Malayalam channels</summary>",
+    ]
+    all_updated = mal_updated + sp_updated
+    if all_updated:
+        lines += ["#### Updated links", *[f"- {x}" for x in all_updated], ""]
+    else:
+        lines += ["No stream links changed today.", ""]
+    lines += [
+        "<details><summary>Unchanged / locked channels</summary>",
         "",
-        *[f"- {c['name']} (`{c['tvg_id']}`)" for c in malayalam],
-        "",
-        "</details>",
-        "",
-        "<details><summary>All Sports channels</summary>",
-        "",
-        *[f"- {c['name']} (`{c['tvg_id']}`)" for c in sports],
+        *[f"- {x}" for x in (mal_same + sp_same)],
         "",
         "</details>",
     ]
@@ -147,55 +197,39 @@ def write_summary(malayalam: list[dict], sports: list[dict]) -> None:
 
 
 def main() -> None:
-    cfg = json.loads(CUSTOM_FILE.read_text(encoding="utf-8"))
-    excluded = [k.lower().strip() for k in cfg.get("excluded_keywords", []) if k.strip()]
-    skip_geo = bool(cfg.get("skip_geo_blocked", True))
-    include_all_sports = bool(cfg.get("include_all_global_sports", False))
-    india_sports_kw = [
-        k.lower().strip()
-        for k in cfg.get("india_sports_keywords", cfg.get("sports_keywords", []))
-        if k.strip()
-    ]
-    global_sports_kw = [
-        k.lower().strip()
-        for k in cfg.get("global_sports_keywords", cfg.get("sports_keywords", []))
-        if k.strip()
-    ]
+    if not CHANNELS_FILE.exists():
+        raise FileNotFoundError(f"Missing {CHANNELS_FILE}")
 
-    fetched_mal = []
-    for url in MALAYALAM_SOURCES:
-        fetched_mal.extend(parse_m3u(fetch_text(url), "Malayalam"))
+    data = json.loads(CHANNELS_FILE.read_text(encoding="utf-8"))
 
-    india_entries = parse_m3u(fetch_text(INDIA_SOURCE), "India")
-    india_sports = [
-        c
-        for c in india_entries
-        if "sports" in c["group"].lower()
-        or any(kw in c["name"].lower() or kw in c["tvg_id"].lower() for kw in india_sports_kw)
-    ]
+    skip_geo = True
+    if CUSTOM_FILE.exists():
+        try:
+            cfg = json.loads(CUSTOM_FILE.read_text(encoding="utf-8"))
+            skip_geo = bool(cfg.get("skip_geo_blocked", True))
+        except Exception as exc:
+            print(f"Warning: could not read {CUSTOM_FILE}: {exc}")
 
-    global_sports = parse_m3u(fetch_text(SPORTS_SOURCE), "Sports")
-    if not include_all_sports:
-        global_sports = [
-            c
-            for c in global_sports
-            if ".in" in c["tvg_id"].lower()
-            or any(kw in c["name"].lower() or kw in c["tvg_id"].lower() for kw in global_sports_kw)
-        ]
+    all_fetched = {}
+    for section, urls in SOURCES.items():
+        entries = []
+        for u in urls:
+            entries.extend(parse_m3u(fetch_text(u)))
+        all_fetched[section] = entries
 
-    malayalam_out = merge_channels(cfg.get("malayalam", []), fetched_mal, excluded, skip_geo)
-    sports_out = merge_channels(
-        cfg.get("sports", []), india_sports + global_sports, excluded, skip_geo
-    )
+    mal_pool = all_fetched["malayalam"] + all_fetched["sports"]
+    sports_pool = all_fetched["sports"] + all_fetched["malayalam"]
 
-    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    payload = {"malayalam": malayalam_out, "sports": sports_out}
-    OUT_FILE.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    mal_out, mal_upd, mal_same = refresh_section(data.get("malayalam", []), mal_pool, skip_geo)
+    sp_out, sp_upd, sp_same = refresh_section(data.get("sports", []), sports_pool, skip_geo)
 
-    print(
-        f"Wrote {len(malayalam_out)} Malayalam and {len(sports_out)} Sports channels to {OUT_FILE}"
-    )
-    write_summary(malayalam_out, sports_out)
+    new_data = dict(data)
+    new_data["malayalam"] = mal_out
+    new_data["sports"] = sp_out
+
+    CHANNELS_FILE.write_text(json.dumps(new_data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Sync complete. Updated {len(mal_upd)} Malayalam and {len(sp_upd)} Sports links.")
+    write_summary(mal_upd, sp_upd, mal_same, sp_same)
 
 
 if __name__ == "__main__":
