@@ -11,23 +11,23 @@
     {
       "name": "Kerala Vision",
       "tvg_id": "KeralaVision.in",
-      "logo": "",
+      "logo": "https://i.imgur.com/SWNjyyp.png",
       "group": "Malayalam",
-      "url": "https://mumt03.tangotv.in/KERALAVISION/index.m3u8",
+      "url": "https://cdn.pishow.tv/ott/live/243/master.m3u8",
       "headers": {}
     },
     {
       "name": "Kairali WE",
       "tvg_id": "KairaliWe.in",
-      "logo": "",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png",
       "group": "Malayalam",
-      "url": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/wetv_nim_https/050522/wetv/playlist.m3u8",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8",
       "headers": {}
     },
     {
       "name": "Malappuram Cable Vision",
       "tvg_id": "MalappuramCableVision.in",
-      "logo": "",
+      "logo": "https://cdn.aptoide.com/imgs/f/c/d/fcdcdfe7f3ced7623f252e9ea0080374_icon.png",
       "group": "Malayalam",
       "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
       "headers": {}
@@ -567,7 +567,7 @@
       "tvg_id": "RedBullTV.at",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Red_Bull_TV_logo.svg/512px-Red_Bull_TV_logo.svg.png",
       "group": "Sports",
-      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
+      "url": "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8",
       "headers": {}
     },
     {
