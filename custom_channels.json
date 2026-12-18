@@ -1,0 +1,91 @@
+{
+  "excluded_keywords": [
+    "24 news hd",
+    "asianet suvarna news",
+    "in 24 news",
+    "janam tv",
+    "shekinah tv",
+    "raj musix malayalam",
+    "kannur vision",
+    "wayanad vision"
+  ],
+  "skip_geo_blocked": true,
+  "include_all_global_sports": false,
+  "india_sports_keywords": [
+    "dd sports",
+    "cricket",
+    "red bull",
+    "ptv sports",
+    "a sports",
+    "ten sports",
+    "willow",
+    "kabaddi",
+    "khel",
+    "fancode",
+    "sports"
+  ],
+  "global_sports_keywords": [
+    "dd sports",
+    "cricket",
+    "red bull",
+    "ptv sports",
+    "a sports",
+    "ten sports",
+    "willow",
+    "kabaddi",
+    "khel",
+    "fancode"
+  ],
+  "malayalam": [
+    {
+      "name": "Kappa TV",
+      "tvg_id": "KappaTV.in",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/2/22/Kappa_TV_logo.png",
+      "group": "Malayalam",
+      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Kerala Vision",
+      "tvg_id": "KeralaVision.in",
+      "logo": "",
+      "group": "Malayalam",
+      "url": "https://mumt03.tangotv.in/KERALAVISION/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Kairali WE",
+      "tvg_id": "KairaliWe.in",
+      "logo": "",
+      "group": "Malayalam",
+      "url": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/wetv_nim_https/050522/wetv/playlist.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Malappuram Cable Vision",
+      "tvg_id": "MalappuramCableVision.in",
+      "logo": "",
+      "group": "Malayalam",
+      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+      "headers": {}
+    }
+  ],
+  "sports": [
+    {
+      "name": "DD Sports",
+      "tvg_id": "DDSports.in",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/6/6b/DD_Sports_logo.png",
+      "group": "Sports",
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Red Bull TV",
+      "tvg_id": "RedBullTV.at",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Red_Bull_TV_logo.svg/512px-Red_Bull_TV_logo.svg.png",
+      "group": "Sports",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8",
+      "headers": {}
+    }
+  ]
+}
