@@ -141,14 +141,6 @@
       }
     },
     {
-      "name": "Mazhavil Manorama (576p)",
-      "tvg_id": "MazhavilManorama.in@SD",
-      "logo": "https://i.imgur.com/fjgzW20.png",
-      "group": "Entertainment",
-      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8",
-      "headers": {}
-    },
-    {
       "name": "Mazhavil Manorama HD (1080p)",
       "tvg_id": "MazhavilManorama.in@HD",
       "logo": "https://i.imgur.com/fjgzW20.png",
@@ -196,14 +188,6 @@
       "logo": "https://iptv.mediavisionlive.in/image/Media-Vision-TV.png",
       "group": "Undefined",
       "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "meWATCH LIVE 1 (1080p)",
-      "tvg_id": "meWATCHLIVE1.sg@SD",
-      "logo": "https://i.imgur.com/ppxUDxB.png",
-      "group": "Entertainment",
-      "url": "https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd",
       "headers": {}
     },
     {
