@@ -33,22 +33,6 @@
       "headers": {}
     },
     {
-      "name": "24 News (576p)",
-      "tvg_id": "24News.in@SD",
-      "logo": "https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png",
-      "group": "News",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "tvg_id": "AJNetNews.in@SD",
-      "logo": "https://i.imgur.com/DT9VB1Q.png",
-      "group": "News",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "headers": {}
-    },
-    {
       "name": "Amrita TV (720p)",
       "tvg_id": "AmritaTV.in@SD",
       "logo": "https://i.imgur.com/WdSjlPl.png",
@@ -96,22 +80,6 @@
       "logo": "https://i.imgur.com/cps67hs.png",
       "group": "Movies",
       "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Asianet News (1080p)",
-      "tvg_id": "AsianetNews.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_NEWS/images/LOGO_HD/image.png",
-      "group": "News",
-      "url": "https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Big TV 24x7 (1080p)",
-      "tvg_id": "BigTV24x7.in@SD",
-      "logo": "https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png",
-      "group": "News",
-      "url": "https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8",
       "headers": {}
     },
     {
@@ -173,6 +141,24 @@
       }
     },
     {
+      "name": "Mazhavil Manorama (576p)",
+      "tvg_id": "MazhavilManorama.in@SD",
+      "logo": "https://i.imgur.com/fjgzW20.png",
+      "group": "Entertainment",
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Mazhavil Manorama HD (1080p)",
+      "tvg_id": "MazhavilManorama.in@HD",
+      "logo": "https://i.imgur.com/fjgzW20.png",
+      "group": "Entertainment",
+      "url": "https://fta.ektv.in/live/245/master.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+      }
+    },
+    {
       "name": "Drishya TV (576p)",
       "tvg_id": "DrishyaTV.in@SD",
       "logo": "https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw",
@@ -205,172 +191,6 @@
       "headers": {}
     },
     {
-      "name": "Goodness TV (576p)",
-      "tvg_id": "GoodnessTV.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/s143091_ld_h15_aa.png?lock=720x540",
-      "group": "Religious",
-      "url": "https://fta.ektv.in/live/704/master.m3u8",
-      "headers": {
-        "User-Agent": "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "name": "Harvest TV (720p)",
-      "tvg_id": "HarvestTV.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARVEST_TV_24X7/images/LOGO_HD/image.png",
-      "group": "Religious",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Harvest TV Keralam (720p)",
-      "tvg_id": "HarvestTVKeralam.in@SD",
-      "logo": "https://i.imgur.com/1DyPuIt.png",
-      "group": "Religious",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Jaihind TV (576p)",
-      "tvg_id": "JaihindTV.in@SD",
-      "logo": "https://i.imgur.com/NaiA73p.png",
-      "group": "Entertainment",
-      "url": "https://fta.ektv.in/live/700/master.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "name": "Jeevan TV (576p)",
-      "tvg_id": "JeevanTV.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Jeevan_TV.png",
-      "group": "General",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Kairali Arabia (576p)",
-      "tvg_id": "KairaliArabia.in@SD",
-      "logo": "https://i.imgur.com/BBEfplL.png",
-      "group": "General",
-      "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Kairali News (720p)",
-      "tvg_id": "KairaliNews.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540",
-      "group": "News",
-      "url": "https://cdn.pishow.tv/ott/live/1469/master.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Kairali TV (576p)",
-      "tvg_id": "KairaliTV.in@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Kairali_TV.svg/500px-Kairali_TV.svg.png",
-      "group": "General",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Kasargod Vision (576p)",
-      "tvg_id": "KasargodVision.in@SD",
-      "logo": "https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/kasaragodvsn/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "KCN Kasargod (576p)",
-      "tvg_id": "KCNKasargod.in@SD",
-      "logo": "https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Kerala Today TV (1080p)",
-      "tvg_id": "KeralaTodayTV.in@SD",
-      "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Kite Victers (720p)",
-      "tvg_id": "KiteVicters.in@SD",
-      "logo": "https://i.imgur.com/kj4OEsb.png",
-      "group": "Education",
-      "url": "https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Magnavision TV (720p)",
-      "tvg_id": "MagnavisionTV.uk@SD",
-      "logo": "https://i.imgur.com/mUHixbi.png",
-      "group": "Entertainment",
-      "url": "https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Malabar Channel Live (720p)",
-      "tvg_id": "MalabarChannelLive.in@SD",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
-      "group": "Entertainment",
-      "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Malabar Plus (720p)",
-      "tvg_id": "MalabarPlus.in@SD",
-      "logo": "https://i.ibb.co/p6kf0FfH/1000151556.png",
-      "group": "Entertainment",
-      "url": "http://cloud.logichost.in:1935/live/mplus/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Manorama News (1080p)",
-      "tvg_id": "ManoramaNews.in@SD",
-      "logo": "https://i.imgur.com/adjRrVx.png",
-      "group": "News",
-      "url": "https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Mathrubhumi News (720p)",
-      "tvg_id": "MathrubhumiNews.in@SD",
-      "logo": "https://i.imgur.com/diQftzP.png",
-      "group": "News",
-      "url": "https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Mazhavil Manorama (576p)",
-      "tvg_id": "MazhavilManorama.in@SD",
-      "logo": "https://i.imgur.com/fjgzW20.png",
-      "group": "Entertainment",
-      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Mazhavil Manorama HD (1080p)",
-      "tvg_id": "MazhavilManorama.in@HD",
-      "logo": "https://i.imgur.com/fjgzW20.png",
-      "group": "Entertainment",
-      "url": "https://fta.ektv.in/live/245/master.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "name": "Media One (720p)",
-      "tvg_id": "MediaOne.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MEDIA_ONE/images/LOGO_HD/image.png",
-      "group": "News",
-      "url": "https://cdn.pishow.tv/ott/live/1481/master.m3u8",
-      "headers": {}
-    },
-    {
       "name": "Mediavision TV (576i)",
       "tvg_id": "MediavisionTV.in@SD",
       "logo": "https://iptv.mediavisionlive.in/image/Media-Vision-TV.png",
@@ -379,11 +199,11 @@
       "headers": {}
     },
     {
-      "name": "MTA7 Asia (1080p)",
-      "tvg_id": "MTA7Asia.uk@SD",
-      "logo": "https://i.imgur.com/3Nl8Tpu.png",
-      "group": "Religious",
-      "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
+      "name": "meWATCH LIVE 1 (1080p)",
+      "tvg_id": "meWATCHLIVE1.sg@SD",
+      "logo": "https://i.imgur.com/ppxUDxB.png",
+      "group": "Entertainment",
+      "url": "https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd",
       "headers": {}
     },
     {
@@ -392,38 +212,6 @@
       "logo": "https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png",
       "group": "Entertainment",
       "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Nattuvartha (1080p)",
-      "tvg_id": "Nattuvartha.in@SD",
-      "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "New Vision HD (576p)",
-      "tvg_id": "NewVisionHD.in@SD",
-      "logo": "https://i.ibb.co/Sw4cdy9b/new-vision-hd.jpg",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/newvision2924/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "News18 Kerala (1080p)",
-      "tvg_id": "News18Kerala.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png",
-      "group": "News",
-      "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "News Malayalam 24x7 (1080p)",
-      "tvg_id": "NewsMalayalam24x7.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7/images/LOGO_HD/image.png",
-      "group": "News",
-      "url": "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8",
       "headers": {}
     },
     {
@@ -451,38 +239,6 @@
       "headers": {}
     },
     {
-      "name": "Potta-Divine TV USA (480p)",
-      "tvg_id": "PottaDivineTVUSA.us@SD",
-      "logo": "https://i.imgur.com/Yx0AnLW.png",
-      "group": "Religious",
-      "url": "https://playout7multirtmp.tulix.tv/live21/Stream1/playlist.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Powervision TV (720p)",
-      "tvg_id": "PowervisionTV.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540",
-      "group": "Religious",
-      "url": "https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Powran Media (720p)",
-      "tvg_id": "PowranMedia.in@SD",
-      "logo": "https://i.ibb.co/XrBb1DNZ/1000153157.png",
-      "group": "Entertainment",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Pravasi Channel (1080p)",
-      "tvg_id": "PravasiChannel.in@SD",
-      "logo": "https://i.imgur.com/1dHarb7.png",
-      "group": "Undefined",
-      "url": "https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
-      "headers": {}
-    },
-    {
       "name": "Pulari TV (576p)",
       "tvg_id": "PulariTV.in@SD",
       "logo": "https://i.imgur.com/v5urG30.png",
@@ -491,27 +247,35 @@
       "headers": {}
     },
     {
-      "name": "Raj News Malayalam (576p)",
-      "tvg_id": "RajNewsMalayalam.in@SD",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_NEWS_MALAYALAM/images/LOGO_HD/image.png",
-      "group": "News",
-      "url": "https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8",
+      "name": "K7 Keralam Channel (1080p)",
+      "tvg_id": "K7KeralamChannel.in@SD",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HJ1d-xOsWKg7ZYyU7algdOhJspVrXQUvQnCxqKfsrw&s=10",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
       "headers": {}
     },
     {
-      "name": "Real News Kerala (1080p)",
-      "tvg_id": "RealNewsKerala.in@SD",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Real_News_Kerala.png",
+      "name": "Media Vision Live TV (576p)",
+      "tvg_id": "MediaVisionLiveTV.in@SD",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
       "group": "News",
-      "url": "https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8",
       "headers": {}
     },
     {
-      "name": "Reporter TV (576p)",
-      "tvg_id": "ReporterTV.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/s85096_ld_h15_aa.png?lock=720x540",
-      "group": "News",
-      "url": "https://cdn.pishow.tv/ott/live/1510/master.m3u8",
+      "name": "Network Payyanur (576p)",
+      "tvg_id": "NetworkPayyanur.in@SD",
+      "logo": "https://play-lh.googleusercontent.com/xIfTwT6zDR2ZIXzHQww22f4pf6uahuDe_f0qexCJfKgvf4QD34g-RPAEPj5BVW6HjCldWcO9d8af93mDZAX0",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "NewStar (576p)",
+      "tvg_id": "NewStar.in@SD",
+      "logo": "https://play-lh.googleusercontent.com/JLiLXoTU8b57K5qjOdLZ_vlsZ45DpKdVOsobf9WIOYuX9MzEztvmdnTDJOSjnasmOlC4ZblYfgBb7nYYz2fBZw=w240-h480-rw",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
       "headers": {}
     },
     {
@@ -523,30 +287,6 @@
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
       }
-    },
-    {
-      "name": "Shalom (1080p)",
-      "tvg_id": "Shalom.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540",
-      "group": "Religious",
-      "url": "https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Shalom Global (1080p)",
-      "tvg_id": "Shalom.in@Global",
-      "logo": "https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540",
-      "group": "Religious",
-      "url": "https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Shalom America (720p)",
-      "tvg_id": "ShalomAmerica.us@SD",
-      "logo": "https://i.imgur.com/qUjsV79.png",
-      "group": "Religious",
-      "url": "https://livestreamcdn.net:444/ShalomTV/ShalomTV/playlist.m3u8",
-      "headers": {}
     },
     {
       "name": "South Vision (1080p)",
@@ -597,14 +337,6 @@
       "headers": {}
     },
     {
-      "name": "VBC News (1080p)",
-      "tvg_id": "VBCNews.in@SD",
-      "logo": "https://i.imgur.com/SvXCjha.png",
-      "group": "News",
-      "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
-      "headers": {}
-    },
-    {
       "name": "VCV (720p)",
       "tvg_id": "VCV.in@SD",
       "logo": "https://i.imgur.com/KbU36xI.png",
@@ -637,6 +369,182 @@
       "headers": {}
     },
     {
+      "name": "Kairali Arabia (576p)",
+      "tvg_id": "KairaliArabia.in@SD",
+      "logo": "https://i.imgur.com/BBEfplL.png",
+      "group": "General",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Kairali TV (576p)",
+      "tvg_id": "KairaliTV.in@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Kairali_TV.svg/500px-Kairali_TV.svg.png",
+      "group": "General",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Kasargod Vision (576p)",
+      "tvg_id": "KasargodVision.in@SD",
+      "logo": "https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/kasaragodvsn/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "KCN Kasargod (576p)",
+      "tvg_id": "KCNKasargod.in@SD",
+      "logo": "https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Kerala Today TV (1080p)",
+      "tvg_id": "KeralaTodayTV.in@SD",
+      "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Magnavision TV (720p)",
+      "tvg_id": "MagnavisionTV.uk@SD",
+      "logo": "https://i.imgur.com/mUHixbi.png",
+      "group": "Entertainment",
+      "url": "https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Malabar Channel Live (720p)",
+      "tvg_id": "MalabarChannelLive.in@SD",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+      "group": "Entertainment",
+      "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Malabar Plus (720p)",
+      "tvg_id": "MalabarPlus.in@SD",
+      "logo": "https://i.ibb.co/p6kf0FfH/1000151556.png",
+      "group": "Entertainment",
+      "url": "http://cloud.logichost.in:1935/live/mplus/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "24 News (576p)",
+      "tvg_id": "24News.in@SD",
+      "logo": "https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png",
+      "group": "News",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "tvg_id": "AJNetNews.in@SD",
+      "logo": "https://i.imgur.com/DT9VB1Q.png",
+      "group": "News",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Asianet News (1080p)",
+      "tvg_id": "AsianetNews.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ASIANET_NEWS/images/LOGO_HD/image.png",
+      "group": "News",
+      "url": "https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Big TV 24x7 (1080p)",
+      "tvg_id": "BigTV24x7.in@SD",
+      "logo": "https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png",
+      "group": "News",
+      "url": "https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Kairali News (720p)",
+      "tvg_id": "KairaliNews.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540",
+      "group": "News",
+      "url": "https://cdn.pishow.tv/ott/live/1469/master.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Kite Victers (720p)",
+      "tvg_id": "KiteVicters.in@SD",
+      "logo": "https://i.imgur.com/kj4OEsb.png",
+      "group": "Education",
+      "url": "https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Manorama News (1080p)",
+      "tvg_id": "ManoramaNews.in@SD",
+      "logo": "https://i.imgur.com/adjRrVx.png",
+      "group": "News",
+      "url": "https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Mathrubhumi News (720p)",
+      "tvg_id": "MathrubhumiNews.in@SD",
+      "logo": "https://i.imgur.com/diQftzP.png",
+      "group": "News",
+      "url": "https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Media One (720p)",
+      "tvg_id": "MediaOne.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MEDIA_ONE/images/LOGO_HD/image.png",
+      "group": "News",
+      "url": "https://cdn.pishow.tv/ott/live/1481/master.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "New Vision HD (576p)",
+      "tvg_id": "NewVisionHD.in@SD",
+      "logo": "https://i.ibb.co/Sw4cdy9b/new-vision-hd.jpg",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/newvision2924/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "News18 Kerala (1080p)",
+      "tvg_id": "News18Kerala.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png",
+      "group": "News",
+      "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "News Malayalam 24x7 (1080p)",
+      "tvg_id": "NewsMalayalam24x7.in@SD",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7/images/LOGO_HD/image.png",
+      "group": "News",
+      "url": "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Reporter TV (576p)",
+      "tvg_id": "ReporterTV.in@SD",
+      "logo": "https://dtil.tmsimg.com/assets/s85096_ld_h15_aa.png?lock=720x540",
+      "group": "News",
+      "url": "https://cdn.pishow.tv/ott/live/1510/master.m3u8",
+      "headers": {}
+    },
+    {
+      "name": "Nattuvartha (1080p)",
+      "tvg_id": "Nattuvartha.in@SD",
+      "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+      "group": "Entertainment",
+      "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8",
+      "headers": {}
+    },
+    {
       "name": "Drisya News Pala (576p)",
       "tvg_id": "DrisyaNewsPala.in@SD",
       "logo": "https://play-lh.googleusercontent.com/9HetsKoBEAixDgC6P9kKuy7EqiPmd2wUewuaD0-DuDbBxrHmQPTGIsc6DtZd5nmj5pod-mHLlIWJMOFlsC0XPWA",
@@ -644,46 +552,6 @@
       "url": "https://live.skystream.in/live/DrisyaPala2924/index.m3u8",
       "headers": {}
     },
-    {
-      "name": "K7 Keralam Channel (1080p)",
-      "tvg_id": "K7KeralamChannel.in@SD",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HJ1d-xOsWKg7ZYyU7algdOhJspVrXQUvQnCxqKfsrw&s=10",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Media Today News HD (1080p)",
-      "tvg_id": "MediaTodayNewsHD.in@SD",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/mediatday/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Media Vision Live TV (576p)",
-      "tvg_id": "MediaVisionLiveTV.in@SD",
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
-      "group": "News",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "Network Payyanur (576p)",
-      "tvg_id": "NetworkPayyanur.in@SD",
-      "logo": "https://play-lh.googleusercontent.com/xIfTwT6zDR2ZIXzHQww22f4pf6uahuDe_f0qexCJfKgvf4QD34g-RPAEPj5BVW6HjCldWcO9d8af93mDZAX0",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
-      "headers": {}
-    },
-    {
-      "name": "NewStar (576p)",
-      "tvg_id": "NewStar.in@SD",
-      "logo": "https://play-lh.googleusercontent.com/JLiLXoTU8b57K5qjOdLZ_vlsZ45DpKdVOsobf9WIOYuX9MzEztvmdnTDJOSjnasmOlC4ZblYfgBb7nYYz2fBZw=w240-h480-rw",
-      "group": "Entertainment",
-      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
-      "headers": {}
-    }
   ],
   "sports": [
     {
