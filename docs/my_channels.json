@@ -639,7 +639,7 @@
       "tvg_id": "PTVSports.pk@SD",
       "logo": "https://i.imgur.com/CPm6GHA.png",
       "group": "Sports",
-      "url": "http://103.250.28.74:8000/play/a019/index.m3u8",
+      "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
       "headers": {}
     },
     {
@@ -719,7 +719,7 @@
       "tvg_id": "TenSportsPakistan.pk@SD",
       "logo": "https://i.imgur.com/7qS6TcE.png",
       "group": "Sports",
-      "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
+      "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
       "headers": {}
     },
     {
